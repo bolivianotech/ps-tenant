@@ -1,0 +1,20 @@
+<h1>Bienvenido al sistema{{user ? ', ' + user.name : ''}}</h1>
+
+@if (user) {
+  <div>
+    <p><strong>Nombre:</strong> {{ user.name }}</p>
+    <p><strong>Email:</strong> {{ user.email }}</p>
+  </div>
+}
+
+@if (tenant) {
+  <div>
+    <h2>Información del Tenant</h2>
+    <p><strong>ID:</strong> {{ tenant.id }}</p>
+    <p><strong>Nombre:</strong> {{ tenant.nombre }}</p>
+    <p><strong>Direccion:</strong> {{ tenant.direccion }}</p>
+    <p><strong>Telefono:</strong> {{ tenant.telefono }}</p>
+  </div>
+}
+
+
